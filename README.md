@@ -18,3 +18,10 @@ Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador", porqu
 2. Arraste o **Unichromi.app** para a pasta **Aplicativos** e abra.
 
 Na primeira vez, o macOS avisa que não pode verificar o desenvolvedor. Vá em **Ajustes do Sistema → Privacidade e Segurança** e clique em **Abrir Mesmo Assim**.
+
+## Linux (64 bits)
+
+1. Baixe **Unichromi-Linux-x64.zip** e extraia.
+2. Dê dois cliques em **Unichromi-x86_64.AppImage**. Se não abrir, rode no terminal, na pasta extraída: `chmod +x Unichromi-x86_64.AppImage && ./Unichromi-x86_64.AppImage`.
+
+Precisa do WebKitGTK 4.1, que já vem no Ubuntu 22.04 ou mais novo e no Fedora com GNOME. Se faltar: `sudo apt install libwebkit2gtk-4.1-0` (Ubuntu/Debian) ou `sudo dnf install webkit2gtk4.1` (Fedora).
