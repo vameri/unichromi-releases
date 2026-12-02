@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Unichromi
+Comment=Navegador leve em Rust com buscador próprio
+Exec=unichromi
+Icon=unichromi
+Categories=Network;WebBrowser;
